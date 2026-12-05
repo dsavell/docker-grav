@@ -238,6 +238,11 @@ account or group in the container.
 
 ## Changelog
 
+- **05/12/2026:**
+  - Upgraded the base image from Alpine 3.24 to Alpine 3.25.
+  - Removed explicit upgrades of musl, zlib, and OpenSSL; packages now come from the Alpine 3.25 repositories.
+- **24/11/2026:**
+  - Added OpenSSL to the explicitly upgraded base libraries.
 - **10/11/2026:**
   - Migrated the container base image from Debian to Alpine Linux.
   - Reduced image size from 256.8 MB to 53.27 MB (79.3% smaller).
